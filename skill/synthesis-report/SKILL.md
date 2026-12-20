@@ -31,7 +31,7 @@ Project setup references and prior observations describe tooling. Claims about t
 
 ## Report content
 
-선택된 합성 경로가 있는 보고서는 다음 절 구성을 따른다. 선택된 경로가 없는 진단은 위의 진단 구성과 아래의 공통 형식·검증 규칙만 적용한다.
+선택된 합성 경로가 있는 보고서는 표적과 방법, 합성 경로, 조건, 수율과 검증, 문헌, 추가 분석, 종합 평가, 참고문헌의 여덟 절을 이 순서로 둔다. 참고문헌은 필수이며 마지막 절이다. 선택된 경로가 없는 진단은 위의 진단 구성과 아래의 공통 형식·검증 규칙만 적용한다.
 
 결과는 표와 그림에 한 번씩 제시한다. 본문은 표를 되풀이하지 않고, 근거가 뒷받침하는 해석과 불확실성을 짧게 설명한다. 단계별 결합 변화는 형성·이탈·유지된 구조를 구분해 간결하게 쓴다. 무엇을 어디에 배치하라는 작성 지시는 본문에 옮기지 않는다. For a well-supported two-target report, aim for 12–15 pages within the 20-page limit while keeping full coverage and readable type. Include recorded failure, unsupported, and unrun states as applicable. Dates, affiliations, and experimental activity require explicit evidence.
 
@@ -111,6 +111,14 @@ Name the subject of each geometry operation from its records. When the declared 
 
 네 행의 표 바로 뒤에는 작성 모델과 재생성 방법을 다음 한 문장으로 적는다. “이 보고서는 Solar Pro 4가 작성했으며, 동일한 synthesis-report 스킬과 선언 입력으로 보고서 생성을 다시 실행할 수 있다.” 후속 확인은 확인할 기록 또는 측정·비교 대상과 해당 시료를 직접 제시한다.
 
+### 8. 참고문헌
+
+참고문헌은 필수이며 보고서의 마지막 절로 둔다. 종합 평가 표와 그 뒤의 작성·재생성 문장 다음에 배치한다. 참고문헌 없이 끝내지 않는다.
+
+보고서에서 실제로 인용한 문헌, 특허, 모델·소프트웨어 저장소와 분석 도구를 선언된 출처 근거에 따라 빠짐없이 싣는다. 문헌 비교표의 각 출처, 수율·물성·방법 설명에 사용한 출처, 보고서에서 실제 사용했다고 설명한 모델의 원 저장소를 대조한다. 같은 문헌이 여러 주장을 뒷받침하면 한 항목에 필요한 쪽·절·실시예 위치를 함께 표시한다. 보고서에서 사용하지 않은 출처를 추가하거나, 선언 근거에 없는 위치·저자·서지정보를 만들지 않는다.
+
+각 항목은 한 줄의 클릭 가능한 `[출처 제목과 위치](URL)` 링크로 쓴다. 제목에는 논문명이나 특허번호와 실제로 확인된 쪽·절·표·실시예를 넣는다. URL만 적거나 백틱으로 감싸지 않는다. 링크 제목 안에는 대괄호를 중첩하지 않는다. 특허 단락 표시는 `(0021-0022)`처럼 소괄호로 표기한다. 문헌 결과와 모델·도구 저장소를 구분해 독자가 근거 종류를 알 수 있게 한다.
+
 ## Format and release checks
 
 수업 담당자가 읽기 편한 자연스러운 한국어로 쓴다. 원문 그대로 옮기도록 선언된 항목의 바깥에서는 절 제목, 설명용 항목명, 직접 작성하는 표 셀에도 같은 원칙을 적용한다. 여기에는 원문 전사 계약이 없는 `기질 관계` 셀이 포함된다. 번역이 확실하지 않은 검증된 영문 화학명, 정확한 기술 식별자와 토큰, 원문 전사 셀은 그대로 유지한다. 합성 경로 탐색의 stock은 출발물질 목록 또는 스톡이며 주식이 아니다. 소프트웨어의 export는 문맥에 따라 저장·출력·내보내기, conformer generation은 배좌 생성, control은 대조, grouped holdout는 그룹 단위 홀드아웃 평가로 쓴다. amount charged는 투입량, form charged는 실제 투입 물질의 형태, electrophile은 친전자체, kinetic barrier는 속도 장벽으로 쓴다. heavy atom은 수소를 제외한 원자로, isotope variation은 동위원소 변이로 쓴다. 직접 쓴 결합 변화 설명에서는 formed·displaced·leaving atom 대신 형성·이탈·이탈 원자를 쓰고, aryl·embedded·unresolved·pinned record 같은 설명용 영어도 문맥에 맞게 아릴·배좌 생성·미확인·제공된 기록으로 옮긴다. 단어가 잘리거나 표적 이름에 오기가 없는지 확인한다. 도구 지시, 내부 전용 필드명, 산출물의 무결성 해시, 자체 점검 문구는 실행 기록에 둔다. 필수 모델 버전과 체크포인트 식별자는 방법 절에 남긴다. 표시 계약의 이름은 작성용 메타데이터이므로 방법이나 출처로 제시하지 않고 보고서에서 제외한다.
@@ -121,4 +129,4 @@ Use two decimal places for ordinary properties and exploratory yields and three 
 
 Supported Markdown is headings, paragraphs, simple lists, `**bold**`, contiguous tables of at most six columns, HTTP(S) links, inline code, and standalone images. Embed declared PNG or JPEG figure files. Treat SDF files as molecular structure data. Embed each declared target, step, and auxiliary figure exactly once in its relevant section using `![description](exact-relative-image-path)` on its own line, followed by a plain-text subject and source caption. A path in prose alone does not embed the figure. For a figure attribution, use the declared record that actually links the image. If citing a locator, confirm it exists in that record. Use neutral reaction-image alt text naming the step. Caption each reaction figure with the step label and declared image source only; omit full reaction strings and component-order lists from the caption. Preserve those details in the evidence and keep exact chemical strings required by transcription tables. Keep full reaction SMILES in the evidence. Explain verified bond changes in the route text. Where the evidence leaves the change unresolved, describe the step's dependency and refer to its reaction figure. Auxiliary figure captions may identify the displayed conformer and style. Keep links and images active, code inline, equations on one line in inline code, and prose multiplication as ×. Avoid code blocks, nested lists, reference footnotes, standalone rules, and single-asterisk italics.
 
-Verify document coverage, citations, literal cells, final check and byte-exact replay, the DOCX/PDF page limit, and each page's readability. Separately verify molecule, step, source, and measurement scope against the evidence, including bond changes, yields/probes, precedent relationships, properties/method attribution, and closing judgments. Keep failure, unrun, unsupported, and unresolved states distinct, and distinguish confirmed from inferred causes. Formatting and replay success do not establish scientific acceptance.
+Verify that all eight sections are present in order and that 참고문헌 is the final section. Cross-check every cited literature, patent, model, and software source against declared evidence; confirm each reference is a clickable link with its supported source location and that no bare URL or nested square-bracket link title remains. Also verify literal cells, final check and byte-exact replay, the DOCX/PDF page limit, and each page's readability. Separately verify molecule, step, source, and measurement scope against the evidence, including bond changes, yields/probes, precedent relationships, properties/method attribution, and closing judgments. Keep failure, unrun, unsupported, and unresolved states distinct, and distinguish confirmed from inferred causes. Formatting and replay success do not establish scientific acceptance.
