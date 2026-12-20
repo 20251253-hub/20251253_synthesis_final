@@ -11,7 +11,7 @@
 
 ## 스킬
 
-[`skills/synthesis-report/SKILL.md`](skills/synthesis-report/SKILL.md)는 표적 물질을 확인하고 제공된 합성 근거를 사용해 한국어 보고서를 작성하는 절차를 정의합니다. 보고서 작성 당시 스킬의 SHA-256은 `40bbadd65a358414350aed48c1b5af39c6f5e257fcb00cd2577b30ea3bd62c89`입니다.
+[`skill/synthesis-report/SKILL.md`](skill/synthesis-report/SKILL.md)는 표적 물질을 확인하고 제공된 합성 근거를 사용해 한국어 보고서를 작성하는 절차를 정의합니다. 보고서 작성 당시 스킬의 SHA-256은 `40bbadd65a358414350aed48c1b5af39c6f5e257fcb00cd2577b30ea3bd62c89`입니다.
 
 ## 코드와 모델
 
